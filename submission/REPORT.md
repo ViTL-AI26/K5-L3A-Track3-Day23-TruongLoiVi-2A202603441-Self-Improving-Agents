@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Chốt trước val theo ngưỡng mẫu trong BENCHMARK: cần tăng ròng ít nhất 4 cặp trên 40, cho phép tối đa 2 hồi quy nhưng không hồi quy protected hay lỗi critical, và giới hạn tăng token 20 %. Không bắt buộc significance; p và CI vẫn được báo cáo. Các ngưỡng này không dùng kết quả val. |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
